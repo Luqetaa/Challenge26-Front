@@ -1,0 +1,83 @@
+.settings-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.settings-content {
+  padding: 2rem;
+  max-width: 800px;
+}
+
+.settings-section h3 {
+  font-size: 1.2rem;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.api-key-box {
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  padding: 1.5rem;
+  border-radius: var(--radius-md);
+}
+
+.api-key-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.api-key-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.api-status {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: var(--lynn-blue); /* Assuming blue for active since no green */
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: var(--lynn-blue-light);
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+.api-key-input-group {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.api-input, .text-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: white;
+  font-family: monospace;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.text-input {
+  font-family: inherit;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
